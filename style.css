@@ -227,9 +227,20 @@ h3 { line-height: 1.3; letter-spacing: -.028em; font-size: 20px; }
   border: 1px solid var(--line);
   transition: border-color .2s, background .2s;
 }
-.project-card:hover, .pub:hover { border-color: var(--accent); background: var(--tint); }
+.project-card:hover { border-color: var(--accent); background: var(--tint); }
 .project-card svg, .content a svg { width: 17px; height: 17px; color: var(--accent); }
-.pub h3 { font-size: 25px; max-width: 40ch; }
+.org-count { margin-top: 10px; color: var(--muted); }
+.pub + .pub { margin-top: 16px; }
+.pub-type {
+  margin-bottom: 10px;
+  color: var(--accent);
+  font: 600 13px/1.5 Consolas, monospace;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.pub h3 { font-size: 24px; max-width: 44ch; }
+.pub-meta a { text-decoration: underline; text-underline-offset: 3px; }
+.pub-meta { overflow-wrap: anywhere; }
 .inline-link { display: inline-flex; align-items: center; gap: 9px; color: var(--accent); font-size: 17px; font-weight: bold; }
 .inline-link:hover { text-decoration: underline; }
 .project-grid + .lead, .contact-grid { margin-top: 26px; }

@@ -29,7 +29,7 @@
     </symbol>
     <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
     <symbol id="case" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2.5"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 12q10 4 20 0M12 13v2"/></symbol>
-    <symbol id="code" viewBox="0 0 24 24"><path d="m6 7-5 5 5 5m12-10 5 5-5 5M15 3 9 21"/></symbol>
+    <symbol id="patent" viewBox="0 0 24 24"><circle cx="12" cy="9" r="7"/><path d="M8 15 6 22l6-3 6 3-2-7M9 9l2 2 4-4"/></symbol>
     <symbol id="paper" viewBox="0 0 24 24"><path d="M14 2H6q-2 0-2 2v16q0 2 2 2h12q2 0 2-2V8l-6-6v6h6M8 12h8m-8 4h6"/></symbol>
     <symbol id="pen" viewBox="0 0 24 24"><path d="M3 21l6-1 12-12a3.54 3.54 0 0 0-5-5L4 15l-1 6ZM14 5l5 5"/></symbol>
     <symbol id="move" viewBox="0 0 24 24"><path d="M2 12h20m-3-3 3 3-3 3M5 9l-3 3 3 3M12 2v20M9 5l3-3 3 3m-6 14 3 3 3-3"/></symbol>
@@ -43,8 +43,8 @@
     <nav id="navigation" aria-label="Main">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
       <a href="#publications">Research</a>
+      <a href="#projects">Projects</a>
       <a href="#writing">Writing</a>
     </nav>
     <div class="actions">
@@ -80,8 +80,8 @@
   </div>
   <dl class="stats">
     <div><dt><svg><use href="#case"/></svg>Years in AI &amp; software</dt><dd>4+</dd></div>
-    <div><dt><svg><use href="#code"/></svg>Organizations</dt><dd>7</dd></div>
-    <div><dt><svg><use href="#paper"/></svg>Published paper</dt><dd>1</dd></div>
+    <div><dt><svg><use href="#paper"/></svg>Published papers</dt><dd>2</dd></div>
+    <div><dt><svg><use href="#patent"/></svg>Patent application</dt><dd>1</dd></div>
     <div><dt><svg><use href="#pen"/></svg>Articles written</dt><dd>18</dd></div>
   </dl>
 
@@ -98,7 +98,10 @@
   </section>
 
   <section id="experience">
-    <h2>Experience</h2>
+    <div>
+      <h2>Experience</h2>
+      <p class="org-count">7 organizations</p>
+    </div>
     <div class="content">
       <ol class="timeline">
         <li class="timeline-item">
@@ -173,6 +176,62 @@
           </div>
         </li>
       </ol>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Research</h2>
+    <div class="content">
+      <article class="pub">
+        <p class="pub-type">Paper &middot; 2023</p>
+        <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=AVhQfL8AAAAJ&amp;citation_for_view=AVhQfL8AAAAJ:u-x6o8ySG0sC">Blended multi-class text to image synthesis GANs with RoBerTa and Mask R-CNN <svg><use href="#out"/></svg></a></h3>
+        <p class="pub-meta">With R. Aarthi &middot; <a href="https://doi.org/10.1016/j.procs.2023.01.065">Procedia Computer Science, 218, 845&ndash;857</a></p>
+      </article>
+      <article class="pub">
+        <p class="pub-type">Paper &middot; 2021</p>
+        <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=AVhQfL8AAAAJ&amp;citation_for_view=AVhQfL8AAAAJ:u5HHmVD_uO8C">Text to Image GANs with RoBERTa and Fine-grained Attention Networks <svg><use href="#out"/></svg></a></h3>
+        <p class="pub-meta">With R. Aarthi &middot; <a href="https://thesai.org/Publications/ViewPaper?Volume=12&amp;Issue=12&amp;Code=IJACSA&amp;SerialNo=115">IJACSA, 12(12)</a></p>
+      </article>
+      <article class="pub">
+        <p class="pub-type">Patent application &middot; 2025</p>
+        <h3><a href="https://patents.google.com/patent/WO2025224533A1/en">Anonymization of personally identifiable information in images and other spatial signals <svg><use href="#out"/></svg></a></h3>
+        <p class="pub-meta">Co-inventor &middot; Sony Group Corporation &middot; WO2025224533A1</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="content">
+      <div class="project-grid">
+        <a class="project-card" href="https://github.com/Siddharth1698/Analysis-of-DDoS-attack-from-Botnet-devices-using-Machine-Learning-Classifiers">
+          <h3>DDoS Attack Analysis via Botnet-Infected IoT Devices <svg><use href="#out"/></svg></h3>
+          <p>Comparing multiple ML classifiers to detect DDoS attacks from botnet-infected IoT devices.</p>
+        </a>
+        <a class="project-card" href="https://github.com/Siddharth1698/Image-Captioning-with-Inception-LSTM">
+          <h3>Image Captioning with Inception + LSTM <svg><use href="#out"/></svg></h3>
+          <p>Deep learning model combining Inception and LSTM to generate captions on the Flickr8k dataset.</p>
+        </a>
+        <a class="project-card" href="https://github.com/Siddharth1698/Spotify-Recommendation-System-using-Pyspark-and-Kafka">
+          <h3>Spotify Recommendation System <svg><use href="#out"/></svg></h3>
+          <p>Content-based music recommendation pipeline built with PySpark and Kafka.</p>
+        </a>
+        <a class="project-card" href="https://github.com/Siddharth1698/Coursu">
+          <h3>Coursu <svg><use href="#out"/></svg></h3>
+          <p>Course recommendation system that asks a few questions and suggests courses tailored to the user.</p>
+        </a>
+        <a class="project-card" href="https://github.com/Siddharth1698/ResNet-on-CIFAR-10-dataset">
+          <h3>ResNet-34 on CIFAR-10 <svg><use href="#out"/></svg></h3>
+          <p>ResNet-34 built from scratch in PyTorch and trained on the CIFAR-10 dataset.</p>
+        </a>
+        <a class="project-card" href="https://github.com/Siddharth1698/Image-Processing-to-find-the-brightest-area-in-Astronomical-image-and-video-using-Kadane-s-Algorithm">
+          <h3>Brightest-Area Detection in Astronomical Imagery <svg><use href="#out"/></svg></h3>
+          <p>Applies Kadane's Algorithm to locate the brightest region in astronomical images and video.</p>
+        </a>
+    </div>
+      <p class="lead">
+        <a class="inline-link" href="https://github.com/Siddharth1698?tab=repositories">View all 160+ repositories on GitHub <svg><use href="#out"/></svg></a>
+      </p>
     </div>
   </section>
 
@@ -264,53 +323,6 @@
         <div class="award-card"><span>Annual Award: Innovation Award</span></div>
         <div class="award-card"><span>Quarterly Award: Best Performance</span></div>
       </div>
-    </div>
-  </section>
-
-  <section id="publications">
-    <h2>Research</h2>
-    <div class="content">
-      <a class="pub" href="https://thesai.org/Publications/ViewPaper?Volume=12&amp;Issue=12&amp;Code=IJACSA&amp;SerialNo=115">
-        <div>
-          <h3>Text to Image GANs with RoBERTa and Fine-grained Attention Networks</h3>
-          <p class="pub-meta">IJACSA, Vol. 12(12), 2021 &middot; with R. Aarthi, Amrita Vishwa Vidyapeetham <svg><use href="#out"/></svg></p>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="content">
-      <div class="project-grid">
-        <a class="project-card" href="https://github.com/Siddharth1698/Analysis-of-DDoS-attack-from-Botnet-devices-using-Machine-Learning-Classifiers">
-          <h3>DDoS Attack Analysis via Botnet-Infected IoT Devices <svg><use href="#out"/></svg></h3>
-          <p>Comparing multiple ML classifiers to detect DDoS attacks from botnet-infected IoT devices.</p>
-        </a>
-        <a class="project-card" href="https://github.com/Siddharth1698/Image-Captioning-with-Inception-LSTM">
-          <h3>Image Captioning with Inception + LSTM <svg><use href="#out"/></svg></h3>
-          <p>Deep learning model combining Inception and LSTM to generate captions on the Flickr8k dataset.</p>
-        </a>
-        <a class="project-card" href="https://github.com/Siddharth1698/Spotify-Recommendation-System-using-Pyspark-and-Kafka">
-          <h3>Spotify Recommendation System <svg><use href="#out"/></svg></h3>
-          <p>Content-based music recommendation pipeline built with PySpark and Kafka.</p>
-        </a>
-        <a class="project-card" href="https://github.com/Siddharth1698/Coursu">
-          <h3>Coursu <svg><use href="#out"/></svg></h3>
-          <p>Course recommendation system that asks a few questions and suggests courses tailored to the user.</p>
-        </a>
-        <a class="project-card" href="https://github.com/Siddharth1698/ResNet-on-CIFAR-10-dataset">
-          <h3>ResNet-34 on CIFAR-10 <svg><use href="#out"/></svg></h3>
-          <p>ResNet-34 built from scratch in PyTorch and trained on the CIFAR-10 dataset.</p>
-        </a>
-        <a class="project-card" href="https://github.com/Siddharth1698/Image-Processing-to-find-the-brightest-area-in-Astronomical-image-and-video-using-Kadane-s-Algorithm">
-          <h3>Brightest-Area Detection in Astronomical Imagery <svg><use href="#out"/></svg></h3>
-          <p>Applies Kadane's Algorithm to locate the brightest region in astronomical images and video.</p>
-        </a>
-    </div>
-      <p class="lead">
-        <a class="inline-link" href="https://github.com/Siddharth1698?tab=repositories">View all 160+ repositories on GitHub <svg><use href="#out"/></svg></a>
-      </p>
     </div>
   </section>
 
