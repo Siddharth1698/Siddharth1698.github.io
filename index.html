@@ -11,7 +11,7 @@
       if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
     } catch {}
   </script>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
   <script defer src="script.js"></script>
 </head>
 <body>
@@ -30,6 +30,7 @@
     <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
     <symbol id="case" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2.5"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 12q10 4 20 0M12 13v2"/></symbol>
     <symbol id="patent" viewBox="0 0 24 24"><circle cx="12" cy="9" r="7"/><path d="M8 15 6 22l6-3 6 3-2-7M9 9l2 2 4-4"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
     <symbol id="paper" viewBox="0 0 24 24"><path d="M14 2H6q-2 0-2 2v16q0 2 2 2h12q2 0 2-2V8l-6-6v6h6M8 12h8m-8 4h6"/></symbol>
     <symbol id="pen" viewBox="0 0 24 24"><path d="M3 21l6-1 12-12a3.54 3.54 0 0 0-5-5L4 15l-1 6ZM14 5l5 5"/></symbol>
     <symbol id="move" viewBox="0 0 24 24"><path d="M2 12h20m-3-3 3 3-3 3M5 9l-3 3 3 3M12 2v20M9 5l3-3 3 3m-6 14 3 3 3-3"/></symbol>
@@ -44,6 +45,7 @@
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#publications">Research</a>
+      <a href="#patents">Patent</a>
       <a href="#projects">Projects</a>
       <a href="#writing">Writing</a>
     </nav>
@@ -89,10 +91,9 @@
     <h2>About</h2>
     <div class="content">
       <p class="lead">
-        I'm a Technical Specialist at Sony India Software Centre, working across deep learning and
-        agentic AI systems. Over the past several years I've moved from Android and full-stack
-        development into applied NLP and generative AI &mdash; with published research on text-to-image
-        generation and a continued focus on building practical, production-grade LLM applications.
+        At Sony India Software Centre, I build AI agents and applications powered by large language models.
+        I started in Android and full-stack development before moving into natural language processing
+        and generative AI. My research focuses on generating images from text.
       </p>
     </div>
   </section>
@@ -101,8 +102,10 @@
     <h2>Experience</h2>
     <div class="content">
       <article class="employer">
-        <h3>Sony India Software Centre</h3>
-        <p>Bengaluru, India</p>
+        <div class="employer-heading">
+          <h3>Sony India Software Centre</h3>
+          <p><svg aria-hidden="true"><use href="#pin"/></svg>Bengaluru, India</p>
+        </div>
         <ol class="roles">
           <li class="timeline-header">
             <strong>Technical Specialist</strong>
@@ -115,8 +118,10 @@
         </ol>
       </article>
       <article class="employer">
-        <h3>Nokia</h3>
-        <p>Bengaluru, India</p>
+        <div class="employer-heading">
+          <h3>Nokia</h3>
+          <p><svg aria-hidden="true"><use href="#pin"/></svg>Bengaluru, India</p>
+        </div>
         <ol class="roles">
           <li class="timeline-header">
             <strong>Student Trainee, R&amp;D Software Development</strong>
@@ -131,15 +136,21 @@
     <h2>Research</h2>
     <div class="content">
       <article class="pub">
-        <p class="pub-type">Paper &middot; 2023</p>
+        <p class="pub-type">2023</p>
         <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=AVhQfL8AAAAJ&amp;citation_for_view=AVhQfL8AAAAJ:u-x6o8ySG0sC">Blended multi-class text to image synthesis GANs with RoBerTa and Mask R-CNN <svg><use href="#out"/></svg></a></h3>
         <p class="pub-meta">With R. Aarthi &middot; <a href="https://doi.org/10.1016/j.procs.2023.01.065">Procedia Computer Science, 218, 845&ndash;857</a></p>
       </article>
       <article class="pub">
-        <p class="pub-type">Paper &middot; 2021</p>
+        <p class="pub-type">2021</p>
         <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=AVhQfL8AAAAJ&amp;citation_for_view=AVhQfL8AAAAJ:u5HHmVD_uO8C">Text to Image GANs with RoBERTa and Fine-grained Attention Networks <svg><use href="#out"/></svg></a></h3>
         <p class="pub-meta">With R. Aarthi &middot; <a href="https://thesai.org/Publications/ViewPaper?Volume=12&amp;Issue=12&amp;Code=IJACSA&amp;SerialNo=115">IJACSA, 12(12)</a></p>
       </article>
+    </div>
+  </section>
+
+  <section id="patents">
+    <h2>Patent</h2>
+    <div class="content">
       <article class="pub">
         <p class="pub-type">Patent application &middot; 2025</p>
         <h3><a href="https://patents.google.com/patent/WO2025224533A1/en">Anonymization of personally identifiable information in images and other spatial signals <svg><use href="#out"/></svg></a></h3>
